@@ -17,7 +17,7 @@ its status to `done` in both places.
 | [d-008](items/d-008.md) | About Seyma: bio and photo | blocked (owner) | P2 |
 | [d-009](items/d-009.md) | Mark the enquiry event as a key event | open (owner) | P3 |
 | [d-010](items/d-010.md) | Prices for test day and block bookings: both "ask" / on request (owner, 2026-11-13) | done | P3 |
-| [d-011](items/d-011.md) | Terms page with the cancellation policy | blocked (owner) | P3 |
+| [d-011](items/d-011.md) | Cancellation policy: 24 hours, late = full price, more than 10 minutes late = cancelled, illness and emergencies excepted (FAQ on both home pages) | done | P3 |
 | [d-012](items/d-012.md) | Facebook and Instagram links | blocked (owner) | P3 |
 | [d-013](items/d-013.md) | Turkish version of the site | done | P3 |
 | [d-014](items/d-014.md) | Owner to read the Turkish pages | open (owner) | P2 |
@@ -38,7 +38,8 @@ its status to `done` in both places.
 | [d-029](items/d-029.md) | "How did you find Seyma?" on the enquiry form | done | P1 |
 | [d-030](items/d-030.md) | Cost of learning to drive page | done | P2 |
 | [d-031](items/d-031.md) | Recommend-a-friend reward (current pupils only, no end date for now): live on both home pages and the form | done (printable cards still to make) | P2 |
-| [d-032](items/d-032.md) | Posting routine: Nextdoor check daily (5 min), post weekly to end of Nov then every two weeks; same post on Google weekly | recurring (owner) | P2 |
+| [d-032](items/d-032.md) | Posting routine: Nextdoor check daily (5 min); one post a week on Thursday, 5 to 7pm, the same on Nextdoor and Google (owner, 2026-11-29; calendar reminder) | recurring (owner) | P2 |
 | [d-033](items/d-033.md) | Home page that persuades: done; photo, review quotes, pass photos, an offer and a reply time wait for Seyma | in progress (owner facts) | P1 |
 | [d-034](items/d-034.md) | Lesson guide page (what you will learn), English and Turkish, with a printable progress checklist | done | P2 |
 | [d-035](items/d-035.md) | Answers to the questions people ask AI and Google (home page FAQ, EN + TR), plus the rest of the 2026-11-19 visibility pass | open (after d-023, needs Seyma) | P2 |
+| [d-036](items/d-036.md) | Waiting list for full slots (WhatsApp label and messages, not on the site) | open (owner) | P2 |
