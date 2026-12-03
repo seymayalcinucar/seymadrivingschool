@@ -31,7 +31,7 @@ its status to `done` in both places.
 | [d-022](items/d-022.md) | Fuller structured data | done | P2 |
 | [d-023](items/d-023.md) | A page for each test centre | waiting for Seyma's answers (message to forward drafted 2026-11-19) | P1 |
 | [d-024](items/d-024.md) | Turkish guide to getting a UK licence | done | P2 |
-| [d-025](items/d-025.md) | Directory listings | in progress (Nextdoor live; Driving Schools Directory, GoRoadie, Yell submitted 2026-11-19) | P3 |
+| [d-025](items/d-025.md) | Directory listings | in progress (Nextdoor and Driving Schools Directory live; GoRoadie profile not public; Yell submitted; Rated Driving and more sites researched 2026-12-03) | P2 |
 | [d-026](items/d-026.md) | Signs on the car (needed before any new Google verification attempt, d-018) | open (owner) | P2 |
 | [d-027](items/d-027.md) | Local groups, the Turkish community and social posts | open (owner) | P3 |
 | [d-028](items/d-028.md) | Review page with QR code and printable cards | done | P2 |
@@ -43,3 +43,4 @@ its status to `done` in both places.
 | [d-034](items/d-034.md) | Lesson guide page (what you will learn), English and Turkish, with a printable progress checklist | done | P2 |
 | [d-035](items/d-035.md) | Answers to the questions people ask AI and Google (home page FAQ, EN + TR), plus the rest of the 2026-11-19 visibility pass | open (after d-023, needs Seyma) | P2 |
 | [d-036](items/d-036.md) | Waiting list for full slots (WhatsApp label and messages, not on the site) | open (owner) | P2 |
+| [d-037](items/d-037.md) | New prices (taster, two-hour lesson, 5/10/20-lesson blocks): review with Seyma, then publish | waiting for Seyma | P1 |
