@@ -43,4 +43,4 @@ its status to `done` in both places.
 | [d-034](items/d-034.md) | Lesson guide page (what you will learn), English and Turkish, with a printable progress checklist | done | P2 |
 | [d-035](items/d-035.md) | Answers to the questions people ask AI and Google (home page FAQ, EN + TR), plus the rest of the 2026-11-19 visibility pass | open (after d-023, needs Seyma) | P2 |
 | [d-036](items/d-036.md) | Waiting list for full slots (WhatsApp label and messages, not on the site) | open (owner) | P2 |
-| [d-037](items/d-037.md) | New prices: £75 two-hour lesson, £40 taster, blocks 5/10/20 at £360/£700/£1,360 | in progress (site live 2026-12-05; listings to update) | P1 |
+| [d-037](items/d-037.md) | New prices: £40 an hour (£80 a lesson), £40 taster, blocks 5/10/20 at £380/£740/£1,440 | in progress (site live 2026-12-05; listings to update) | P1 |
