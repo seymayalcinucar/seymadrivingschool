@@ -16,7 +16,7 @@ its status to `done` in both places.
 | [d-007](items/d-007.md) | Reviews section | done | P2 |
 | [d-008](items/d-008.md) | About Seyma: bio and photo | blocked (owner) | P2 |
 | [d-009](items/d-009.md) | Mark the enquiry event as a key event | open (owner) | P3 |
-| [d-010](items/d-010.md) | Prices for test day and block bookings: both "ask" / on request (owner, 2026-11-13) | done | P3 |
+| [d-010](items/d-010.md) | Prices for test day and block bookings: test day "ask"; block prices published 2026-12-05 (d-037) | done | P3 |
 | [d-011](items/d-011.md) | Cancellation policy: 24 hours, late = full price, more than 10 minutes late = cancelled, illness and emergencies excepted (FAQ on both home pages) | done | P3 |
 | [d-012](items/d-012.md) | Facebook and Instagram links | blocked (owner) | P3 |
 | [d-013](items/d-013.md) | Turkish version of the site | done | P3 |
@@ -43,4 +43,4 @@ its status to `done` in both places.
 | [d-034](items/d-034.md) | Lesson guide page (what you will learn), English and Turkish, with a printable progress checklist | done | P2 |
 | [d-035](items/d-035.md) | Answers to the questions people ask AI and Google (home page FAQ, EN + TR), plus the rest of the 2026-11-19 visibility pass | open (after d-023, needs Seyma) | P2 |
 | [d-036](items/d-036.md) | Waiting list for full slots (WhatsApp label and messages, not on the site) | open (owner) | P2 |
-| [d-037](items/d-037.md) | New prices (taster, two-hour lesson, 5/10/20-lesson blocks): review with Seyma, then publish | waiting for Seyma | P1 |
+| [d-037](items/d-037.md) | New prices: £75 two-hour lesson, £40 taster, blocks 5/10/20 at £360/£700/£1,360 | in progress (site live 2026-12-05; listings to update) | P1 |
