@@ -595,17 +595,64 @@ p {
   line-height: 1;
 }
 
+/* An inline block, so "per two-hour lesson" wraps beside the figure instead of under it */
 .price small {
+  display: inline-block;
+  max-width: 7em;
   color: rgba(247, 243, 234, 0.75);
   font-size: 1.125rem;
   font-weight: 600;
   letter-spacing: 0;
+  line-height: 1.25;
 }
 
 .price-note {
   margin: 0.75rem 0 0;
   color: rgba(247, 243, 234, 0.8);
   font-weight: 600;
+}
+
+/* Block prices in the price card (home pages) */
+.blocks {
+  width: 100%;
+  margin: 1.5rem 0 0;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.blocks caption {
+  padding-bottom: 0.4rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.blocks th,
+.blocks td {
+  padding: 0.6rem 0;
+  border-top: 1px solid rgba(247, 243, 234, 0.18);
+  vertical-align: middle;
+}
+
+.blocks th {
+  font-weight: 700;
+  text-align: left;
+}
+
+.blocks small {
+  display: block;
+  color: rgba(247, 243, 234, 0.7);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.blocks td {
+  font-size: 1.375rem;
+  font-weight: 800;
+  text-align: right;
 }
 
 .ticks {
